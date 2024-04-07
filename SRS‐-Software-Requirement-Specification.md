@@ -34,7 +34,7 @@ Software Engineering (CSE - 327), 8 April 2024
 
 In an era where convenience is key and time is of the essence, accessing healthcare services efficiently remains a challenge for many. The traditional appointment scheduling processes, long waiting times and the complicated task of finding the right doctor frequently restrict patients access to timely medical care. In comparison to the current rapid advancements in mobile applications, the traditional appointment scheduling method is barely evolving. If a patient could find the right doctor and schedule an appointment using a user-friendly mobile application, that might eliminate the challenges of the traditional appointment scheduling processes.
 
-### **1.1  Purpose**
+## **1.1  Purpose**
 
 The major objective of this project is to reduce dependence on traditional appointment scheduling procedures by creating user-friendly **"MediCareMate"** mobile application that can be used to find specialized doctors, their specifications,  and their availability.  It can also be used for scheduling an appointment,  tracking of ongoing serial number, getting online medical health reports, make payments online, and obtain additional emergency medical services.  Doctors will be able view their daily schedules, and patients will identify the correct doctor and schedule an appointment with the help of this project.
 
@@ -46,3 +46,4 @@ The major objective of this project is to reduce dependence on traditional appoi
 * Designers
 * Stakeholders and Investors
 
+## 1.3  Intended Use
