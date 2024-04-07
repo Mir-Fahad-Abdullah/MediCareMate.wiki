@@ -1,1 +1,1 @@
-SRS‐ Software Requirement Specification
+````Welcome to the MediCareMate wiki!````
