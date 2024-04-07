@@ -1,3 +1,1 @@
-[SRS-Software Requirement Specification for MediCareMate.pdf](https://github.com/Mir-Fahad-Abdullah/MediCareMate/files/14897843/SRS-Software.Requirement.Specification.for.MediCareMate.pdf)
-
-
+[SRS-Software Requirement Specification for MediCareMate.pdf](https://github.com/Mir-Fahad-Abdullah/MediCareMate/files/14897881/SRS-Software.Requirement.Specification.for.MediCareMate.pdf)
