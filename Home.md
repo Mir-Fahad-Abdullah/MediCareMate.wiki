@@ -1,2 +1,2 @@
 # Welcome to the **MediCareMate** wiki!
-## Your software companion that simplifies medical services
+# **Your software companion that simplifies medical services**
