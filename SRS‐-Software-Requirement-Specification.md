@@ -36,3 +36,6 @@ In an era where convenience is key and time is of the essence, accessing healthc
 
 ### **1.1  Purpose**
 
+The major objective of this project is to reduce dependence on traditional appointment scheduling procedures by creating user-friendly **"MediCareMate"** mobile application that can be used to find specialized doctors, their specifications,  and their availability.  It can also be used for scheduling an appointment,  tracking of ongoing serial number, getting online medical health reports, make payments online, and obtain additional emergency medical services.  Doctors will be able view their daily schedules, and patients will identify the correct doctor and schedule an appointment with the help of this project.
+
+## **1.2  Intended Audience**
