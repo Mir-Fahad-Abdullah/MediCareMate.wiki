@@ -100,4 +100,10 @@ Goals:
 
 
 # Chapter 2
-# Overall Description
+## Overall Description
+
+**"MediCareMate"** is a user-friendly software designed that help people to book appointments with doctors easily.  It allows patients to create accounts and find the right doctor based on their specialty and location. Patients can then choose a convenient time for their appointment and schedule it with just a few clicks. The system sends reminders to patients so they don’t forget their appointments.  It also lets patients give feedback after their visit to help improve the service. Doctors can manage their schedules and profiles efficiently through the system. Our aims to make it hassle-free for both patients and doctors to schedule appointments and ensure everyone gets the care they need without any complications.
+
+## 2.1  User Classes and Characteristics
+
+
