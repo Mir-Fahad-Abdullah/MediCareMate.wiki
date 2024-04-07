@@ -34,11 +34,11 @@ Software Engineering (CSE - 327), 8 April 2024
 
 In an era where convenience is key and time is of the essence, accessing healthcare services efficiently remains a challenge for many. The traditional appointment scheduling processes, long waiting times and the complicated task of finding the right doctor frequently restrict patients access to timely medical care. In comparison to the current rapid advancements in mobile applications, the traditional appointment scheduling method is barely evolving. If a patient could find the right doctor and schedule an appointment using a user-friendly mobile application, that might eliminate the challenges of the traditional appointment scheduling processes.
 
-# 1.1  Purpose
+### 1.1  Purpose
 
 The major objective of this project is to reduce dependence on traditional appointment scheduling procedures by creating user-friendly **"MediCareMate"** mobile application that can be used to find specialized doctors, their specifications,  and their availability.  It can also be used for scheduling an appointment,  tracking of ongoing serial number, getting online medical health reports, make payments online, and obtain additional emergency medical services.  Doctors will be able view their daily schedules, and patients will identify the correct doctor and schedule an appointment with the help of this project.
 
-# 1.2  Intended Audience
+### 1.2  Intended Audience
 * Developers
 * Project Managers
 * Project Testers
@@ -46,7 +46,7 @@ The major objective of this project is to reduce dependence on traditional appoi
 * Designers
 * Stakeholders and Investors
 
-# 1.3  Intended Use
+### 1.3  Intended Use
 * **Developers:**
 The SRS outlines the responsibilities of software developers, designers, and testers  involved  in building the app. Developers can leverage this SRS to gain clarity on project objectives, prioritize areas of focus, identify potential enhancements, and assess opportunities for future upgrades or feature additions.
 
@@ -65,7 +65,7 @@ The SRS provides valuable insights into user needs and activities for UI and UX 
 * **Stakeholders and Investors:**
 Stakeholders can use the SRS to obtain a comprehensive understanding of the features, benefits, and purpose of the app. Stakeholders include individuals as well as organizations who have a stake in the app’s success.
 
-# **1.4  Product Scope**
+### **1.4  Product Scope**
 
 The Online Appointment System for visiting doctors strives to offer patients a convenient platform to schedule appointments with healthcare professionals. This system will streamline the process of booking appointments, reducing waiting times, and enhancing overall patient experience.
 
@@ -91,7 +91,7 @@ Goals:
 2. Individuals can save time when scheduling doctor appointments.
 3. Users have the option to receive health tips from online doctors, which can help them in emergency.
 
-# **1.5  Risk Definition**
+### **1.5  Risk Definition**
 
 1. The threat of data breaches or privacy infringements can result in legal ramifications and a loss of trust.
 2. In cases of unstable network connections, the conversation between the user and doctor may experience interruptions.
@@ -104,6 +104,6 @@ Goals:
 
 **"MediCareMate"** is a user-friendly software designed that help people to book appointments with doctors easily.  It allows patients to create accounts and find the right doctor based on their specialty and location. Patients can then choose a convenient time for their appointment and schedule it with just a few clicks. The system sends reminders to patients so they don’t forget their appointments.  It also lets patients give feedback after their visit to help improve the service. Doctors can manage their schedules and profiles efficiently through the system. Our aims to make it hassle-free for both patients and doctors to schedule appointments and ensure everyone gets the care they need without any complications.
 
-# 2.1  User Classes and Characteristics
+### 2.1  User Classes and Characteristics
 
 
