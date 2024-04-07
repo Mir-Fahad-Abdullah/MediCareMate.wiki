@@ -139,9 +139,125 @@ Here are the characteristics of these user classes, that can be developed to ser
 * Want reporting capabilities for analyzing appointment.
 
 **4.  Guest:**
-•	Can see doctor’s profile before deciding to schedule an appointment.
-•	Require basic information about clinic services, locations, and contact details.
-•	Can view the investigation list with pricing rates.
+* Can see doctor’s profile before deciding to schedule an appointment.
+* Require basic information about clinic services, locations, and contact details.
+* Can view the investigation list with pricing rates.
+
+### 2.2  User Needs
+
+In our **"MediCareMate”** project, users need a simple way to book appointments with doctors, receiving reminders to ensure they don’t miss them. They also require access to their medical records and test results for better understanding of their health. They can communication with doctors is essential for asking questions and sharing concerns. Users appreciate the chance to give feedback to improve the service. Ensuring the security of their personal information is crucial. They want convenient access to the appointment booking system, whether online or through an app. Users also seek information about doctors’ qualifications and specialties to make informed choices. Timely updates about appointments or any changes are important. Lastly, the flexibility to reschedule or cancel appointments easily is valued by users.
+
+### 2.3  Operating Environment
+
+Operating environment for the **"MediCareMate"** system is as listed below.
+
+* Operating system: Any kind of OS which supports browsing.
+* Database: MySQL.
+* Platform: Python, Django, Flutter.
+
+
+### 2.4  Constraints
+
+* We have to develop the application in Python language.
+* The developed system must work in the client’s operating environment, which is Windows.
+* There may be constraints on resources like appointment slots, medical staff, or clinic facilities.
+* We have to finish the project within 2 months.
+
+### 2.5  Assumptions
+
+* Users can read and write English.
+* Users have devices that support internet service.
+* Users have internet connection.
+* Users are familiar with web browsing and can interact with website.
+
+
+# Chapter 3
+## Requirements
+
+### 3.1  Functional Requirements
+
+**User view:**
+
+1. As a user, I want to see the doctor’s review and the doctor’s details so that I can get the best doctor according to patient demand.
+**Confirmation:**
+* Users have two options to share their experience and read others’ experience.
+* Users can see the doctor’s details where the doctor got the MBBS degree, how many postgraduation degrees the doctor has, and what the doctor specializes in.
+* Users see the star mark as a review of the doctor and the most popular doctor at the top of the screen of their search specialization.
+
+2. As a user, I want to get an appointment with the doctors and get a serial for an investigation at the hospital.
+**Confirmation:**
+* Users must send requests to get appointments with only one name for that doctor and get a serial number.
+* Users can see the ongoing serial number and see the doctor’s arrival time and exit time.
+* Users can see the investigation prices of hospitals and get an appointment for investigation.
+* Users get their reports online by mail.
+* Users can pay on online method.
+
+3. As a user, I want to cancel my previous appointment if needed so that others can get that serial.
+**confirmation:**
+* Users also can apply for the next appointment at any time.
+* The user can log out and clear his all history.
+
+**Doctor’s view:**
+As a doctor, I can see the patient’s details and previous reports and comments on the patient so that I can give a better treatment to the patient.
+
+**Confirmation:**
+
+* The doctor has two options to share their patient review and read others’ reviews of the patients.
+* A doctor can see the patient’s investigation report.
+* The doctor set their profiles.
+
+**Admin view:**
+As an admin, I can add doctors list as well as hospital list and control the schedule so that everyone can use this easily.
+**Confirmation:**
+
+* Admin set the arrival and exit time of a doctor.
+* Admin sends the reminder to the patient of their appointments.
+* Admin gives the investigation report to the patient.
+* Admin can view the doctor and patient profiles.
+
+**Guest User View:**
+As a guest, I can just see the doctor’s profiles and investigation list with price rates.
+
+### 3.2	Non Functional Requirements
+
+**Performance Requirements:**
+
+* The system must not accumulate high numbers of users without any fault.
+* Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
+
+
+**Security Requirements:**
+
+* System will use secure database.
+* Normal users can just read or write information but they can not edit or modify existing information.
+
+
+**Error Handling:**
+
+* OS must handle expected or non-expected errors in ways that prevent loss in information and long down time period.
+
+
+**Safety Requirements:**
+
+* System use must not cause any harm to human users.
+
+
+# Appendix A
+
+## Glossary
+
+**SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
+
+**MediCareMate:** The platform developed in this project, is designed to facilitate doctor appointments, booking medical tests, online payment, and many more.
+
+**Doctor Appointment:** A doctor appointment system facilitates the scheduling of appointments between patients and healthcare providers. It typically includes features such as appointment booking, availability management, patient registration, and notifications. The system aims to streamline the process of booking appointments, ensuring efficient use of both patients' and doctors' time while enhancing the overall patient experience.
+
+**Medical Tests:** Medical tests refer to diagnostic procedures conducted by healthcare professionals to assess a patient's health status, detect diseases, monitor treatment effectiveness, or screen for potential health issues. These tests can include various methods such as blood tests, imaging studies (like X-rays, MRIs, or CT scans), biopsies, urine tests, genetic tests, and other specialized examinations.
+
+**User Reviews:** User-generated feedback and assessments available on the platform, assisting other users in making informed decisions.
+
+**Payment Processing:** The system used by the hospital/clinic/chamber to receive payments securely from patients through this platform.
+
 
 
 
