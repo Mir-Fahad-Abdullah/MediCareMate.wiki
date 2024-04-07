@@ -4,10 +4,10 @@
 # **Software Requirements Specification for MediCareMate**
 Prepared by:
 
-*Mir Fahad Abdullah - 2121572642
-*Sairat Jamin Shefa - 2122172042
-*Othi Sultana Neha - 2122083642
-*Farjana Akter - 2031721642
+* Mir Fahad Abdullah - 2121572642
+* Sairat Jamin Shefa - 2122172042
+* Othi Sultana Neha - 2122083642
+* Farjana Akter - 2031721642
 
 North South University
 
