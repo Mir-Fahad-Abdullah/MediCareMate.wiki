@@ -80,3 +80,24 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 9. Payment: Users can securely make online payments for their appointments.
 
 
+The objective of our web application is to:
+
+1. Patients can easily schedule appointments with their preferred doctors from anywhere.
+2. People can effortlessly find and schedule appointments saving time and avoiding hassle.
+
+Goals:
+
+1. Our aim is to ensure that everyone can secure appointments with the appropriate doctor.
+2. Individuals can save time when scheduling doctor appointments.
+3. Users have the option to receive health tips from online doctors, which can help them in emergency.
+
+## **1.5  Risk Definition**
+
+1. The threat of data breaches or privacy infringements can result in legal ramifications and a loss of trust.
+2. In cases of unstable network connections, the conversation between the user and doctor may experience interruptions.
+3. High concurrent user activity can lead to server congestion and increased traffic.
+4. Technical malfunctions, payment failures, or disputes during online payment processing can lead to revenue loss and user dissatisfaction.
+
+
+# Chapter 2
+# Overall Description
