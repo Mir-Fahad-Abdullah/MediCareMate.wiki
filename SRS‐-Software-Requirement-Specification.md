@@ -34,11 +34,11 @@ Software Engineering (CSE - 327), 8 April 2024
 
 In an era where convenience is key and time is of the essence, accessing healthcare services efficiently remains a challenge for many. The traditional appointment scheduling processes, long waiting times and the complicated task of finding the right doctor frequently restrict patients access to timely medical care. In comparison to the current rapid advancements in mobile applications, the traditional appointment scheduling method is barely evolving. If a patient could find the right doctor and schedule an appointment using a user-friendly mobile application, that might eliminate the challenges of the traditional appointment scheduling processes.
 
-## **1.1  Purpose**
+## 1.1  Purpose
 
 The major objective of this project is to reduce dependence on traditional appointment scheduling procedures by creating user-friendly **"MediCareMate"** mobile application that can be used to find specialized doctors, their specifications,  and their availability.  It can also be used for scheduling an appointment,  tracking of ongoing serial number, getting online medical health reports, make payments online, and obtain additional emergency medical services.  Doctors will be able view their daily schedules, and patients will identify the correct doctor and schedule an appointment with the help of this project.
 
-## **1.2  Intended Audience**
+## 1.2  Intended Audience
 * Developers
 * Project Managers
 * Project Testers
@@ -47,3 +47,36 @@ The major objective of this project is to reduce dependence on traditional appoi
 * Stakeholders and Investors
 
 ## 1.3  Intended Use
+* **Developers:**
+The SRS outlines the responsibilities of software developers, designers, and testers  involved  in building the app. Developers can leverage this SRS to gain clarity on project objectives, prioritize areas of focus, identify potential enhancements, and assess opportunities for future upgrades or feature additions.
+
+* **Project Managers:**
+Individuals managing the development project ensure its alignment with business goals and track its progress. The SRS provides clarity on the project’s scope, objectives, and constraints, aiding project managers in making well-informed decisions.
+
+* **Project Testers:**
+This SRS can be used by testers to do software assessment in compliance with the specifications provided. This ensures a more organized testing process, as testers can readily understand where to focus their efforts and what types of errors or bugs to seek out based on the information provided in the SRS.
+
+* **Quality Assurance Team:**
+To grasp the intended behavior and features of the application, QA engineers who are responsible for confirming its functionality and quality rely on the SRS. This knowledge facilitates the development of exhaustive test cases to guarantee complete testing compliance.
+
+* **Designers:**
+The SRS provides valuable insights into user needs and activities for UI and UX designers, who are in charge of creating the app’s visual and interactive elements. This advice guides the design process, guaranteeing that the final interface meets user requirements and improves the user experience as a whole.
+
+* **Stakeholders and Investors:**
+Stakeholders can use the SRS to obtain a comprehensive understanding of the features, benefits, and purpose of the app. Stakeholders include individuals as well as organizations who have a stake in the app’s success.
+
+## **1.4  Product Scope**
+
+The Online Appointment System for visiting doctors strives to offer patients a convenient platform to schedule appointments with healthcare professionals. This system will streamline the process of booking appointments, reducing waiting times, and enhancing overall patient experience.
+
+1. Log In: Users can securely log in to their accounts using the credentials they have registered.
+2. Log out: Users have the option to log out of their accounts in order to safeguard their data.
+3. Appointment: Users can schedule appointments with their preferred doctors.
+4. Doctor Arrival and Departure time:  The system will record the arrival and departure times of doctors. Users will be notified at these times.
+5. Ongoing Serial Numbers: Users will receive notifications regarding the current queue status and their estimated turn.
+6. Review of Doctors: Users can submit reviews for doctors by leaving comments about their experiences.
+7. Doctor and Patient Info: Information regarding doctors and patients will be securely stored for future reference.
+8. Test List and Booking: Users will have access to a list of medical tests and can schedule appointments for these tests.
+9. Payment: Users can securely make online payments for their appointments.
+
+
