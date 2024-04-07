@@ -106,4 +106,28 @@ Goals:
 
 ### 2.1  User Classes and Characteristics
 
+This project can be designed to provide a comprehensive and user-friendly platform for scheduling appoint- ments, accessing medical services, and facilitating efficient communication between patients and doctors. Our project is user friendly and hassle-free so anyone can use this application for their emergency situation. Here are the users who can use the system.
+
+* User can be a doctor
+* User can be a patient
+* User can be an admin
+* User can be a guest
+
+**Characteristics:**
+Here are the characteristics of these user classes, that can be developed to serve everyone effectively.
+
+**1. Patients:**
+* patients are seeking medical assistance for various health concerns or illnesses.
+* Want to easily book appointments with doctors.
+* Can see doctor’s professional profile.
+* Require reminders for their appointments.
+* Desire access to their medical history and test results.
+* Appreciate options for providing feedback on their experience.
+
+
+**2. Doctors:**
+• Doctors are offering healthcare services.
+• Need tools to manage their schedules efficiently.
+• Want secure access to patient records and medical histories.
+• Seek ways to maintain professional profiles and credentials.
 
