@@ -116,7 +116,7 @@ This project can be designed to provide a comprehensive and user-friendly platfo
 **Characteristics:**
 Here are the characteristics of these user classes, that can be developed to serve everyone effectively.
 
-**1. Patients:**
+**1.  Patients:**
 * patients are seeking medical assistance for various health concerns or illnesses.
 * Want to easily book appointments with doctors.
 * Can see doctor’s professional profile.
@@ -125,9 +125,24 @@ Here are the characteristics of these user classes, that can be developed to ser
 * Appreciate options for providing feedback on their experience.
 
 
-**2. Doctors:**
-• Doctors are offering healthcare services.
-• Need tools to manage their schedules efficiently.
-• Want secure access to patient records and medical histories.
-• Seek ways to maintain professional profiles and credentials.
+**2.  Doctors:**
+* Doctors are offering healthcare services.
+* Need tools to manage their schedules efficiently.
+* Want secure access to patient records and medical histories.
+* Seek ways to maintain professional profiles and credentials.
+
+**3.  Admin:**
+* Responsible for managing the operations of the healthcare facility.
+* Require tools for appointment scheduling and calendar management and cancelation.
+* Need access to patient records and administrative functions.
+* Seek features for managing billing, insurance claims, and payments.
+* Want reporting capabilities for analyzing appointment.
+
+**4.  Guest:**
+•	Can see doctor’s profile before deciding to schedule an appointment.
+•	Require basic information about clinic services, locations, and contact details.
+•	Can view the investigation list with pricing rates.
+
+
+
 
