@@ -13,6 +13,17 @@ Prepared by:
 
 North South University
 
-Software Engineering (CSE - 327)
-8 April 2024
+Software Engineering (CSE - 327), 8 April 2024
+
+
+# **Revision History**
+
+
+| Revision | Date | Author(s) | Description |
+| --- | --- | --- | --- |
+| 1.0 | 07.04.2024 | Mir Fahad Abdullah | Chapter 1 - Introduction, Chapter 3 - Non Functional Requirement |
+| 2.0 | 06.04.2024 | Sairat Jamin Shefa | Chapter 1 - Introduction|
+| 3.0 | 07.04.2024 | Farjana Akter | Chapter 2 - Overall Description |
+| 4.0 | 07.04.2024 | Othi Sultana Neha | Chapter 3 - Functional Requirements |
+
 
