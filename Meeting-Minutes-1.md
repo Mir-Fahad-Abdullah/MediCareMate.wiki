@@ -21,8 +21,8 @@
 
 |           Action              | Allocated team member(s) |  Deadline   |
 | ------------------------------|:-----------------------: | -----------:|
-|  Research Coding Standards    |         MF,ON            |  08/04/2024 |
-|        Documentation Tool     |         SS,FA            |  08/04/2024 |
+|  Research Coding Standards    |         MF,FA            |  08/04/2024 |
+|        Documentation Tool     |         SS,ON            |  08/04/2024 |
 
 
 
