@@ -1,8 +1,9 @@
-[SRS-Software Requirement Specification for MediCareMate.pdf](https://github.com/Mir-Fahad-Abdullah/MediCareMate/files/14897881/SRS-Software.Requirement.Specification.for.MediCareMate.pdf)
+
 
 
 # **Software Requirements Specification for MediCareMate**
 Prepared by:
+
 
 * Mir Fahad Abdullah - 2121572642
 * Sairat Jamin Shefa - 2122172042
@@ -152,8 +153,8 @@ In our **"MediCareMate”** project, users need a simple way to book appointment
 Operating environment for the **"MediCareMate"** system is as listed below.
 
 * Operating system: Any kind of OS which supports browsing.
-* Database: MySQL.
-* Platform: Python, Django, Flutter.
+* Database: SQLite.
+* Platform: Python, Django, JavaScript.
 
 
 ### 2.4  Constraints
