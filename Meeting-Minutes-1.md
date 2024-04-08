@@ -9,7 +9,8 @@
  **End Time:** 11.30 pm
 
 # Decisions
-
+* Javascript is selected for the project.
+* Django is selected as a FrameWork.
 
 
 
@@ -20,8 +21,8 @@
 
 |           Action              | Allocated team member(s) |  Deadline   |
 | ------------------------------|:-----------------------: | -----------:|
-|  Research Coding Standards    |                          |  08/04/2024 |
-|        Documentation Tool     |                          |  08/04/2024 |
+|  Research Coding Standards    |         MF,ON            |  08/04/2024 |
+|        Documentation Tool     |         SS,FA            |  08/04/2024 |
 
 
 
