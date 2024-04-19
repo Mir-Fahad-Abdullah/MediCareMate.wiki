@@ -10,7 +10,7 @@ patientName
 
 appointmentDate
 
-For Boolean type variables, start with "is/has/have". (if it’s not necessary then you can use Camel naming convention). 
+For Boolean type variables, start with "is/has/have". (if it’s not necessary then you can use Camel naming convention. 
 
 **Examples:**
 
