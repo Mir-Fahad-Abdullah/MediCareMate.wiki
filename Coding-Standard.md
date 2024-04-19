@@ -1,9 +1,9 @@
 # Coding Standards: (JavaScript)
 
 ## Variable Name:
-Should use descriptive and meaningful names for variables. 
+* Should use descriptive and meaningful names for variables. 
 
-For variable names should use the Camel Casing convention. 
+* For variable names should use the Camel Casing convention. 
 
 **Example:**
 patientName 
