@@ -36,9 +36,7 @@ function scheduleAppointment()
 function isAppointmentAvailable() 
 
 ## Package and Module Names:
-Package or module name use in lower case and short. 
-
-For multiple word, use  **“lower_case_with_underscores”**. 
+Package or module name should in lower case and short. For multiple word variable the should in **“lower_case_with_underscores”**.
 
 ## Class Name:
 Class names should normally use the Pascal Casing convention.
