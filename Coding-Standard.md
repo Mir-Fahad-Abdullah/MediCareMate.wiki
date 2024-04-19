@@ -6,6 +6,7 @@
 * For variable names should use the Camel Casing convention. 
 
 **Example:**
+
 patientName 
 
 appointmentDate
