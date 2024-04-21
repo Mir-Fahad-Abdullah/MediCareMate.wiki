@@ -15,5 +15,3 @@ Date/Location: 17 April 2024, Discord and Google Meet.
 * Allocate members to complete case details.
 
 * Each member should came up with UI draft of their functionalities.  
-
-* Each member should came up with UI draft of their functionalities.  
