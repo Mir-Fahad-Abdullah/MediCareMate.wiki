@@ -1,11 +1,12 @@
 # Use Case Details
 ### Title: Create Account
-**Actors: **
+
+**Actors:**
 
 1. Patient
 2. Doctor
 
-**Scenario: **
+**Scenario:**
 
 1. The user enters their details such as name, email address, contact number, password, confirm password and selects their role (Patient, Doctor).
 2. The system validates the entered information for completeness and correctness.
@@ -25,13 +26,13 @@
 
 ### Title: Login
 
-**Actors: **
+**Actors:**
 
 1. Patient
 2. Doctor
 3. Administrator (Admin)
 
-**Scenario: **
+**Scenario:**
 
 1. The user enters their registered email address and password.
 2. The entered password is checked against the stored data by the system.
@@ -52,12 +53,12 @@
 
 ### Title: View Patient’s Profile
 
-**Actors: **
+**Actors:**
 
 1. Patient
 2. Doctor
 
-**Scenario: **
+**Scenario:**
 
 1. A patient logs into the system and finds his previous checkup records in patient’s profile.
 2. For doctor, after login to the system he can visualize the previous checkup records of a specific patient from that patient’s profile.
@@ -82,9 +83,9 @@
 
 ### Title: View Doctors List
 
-**Actors: ** Patient
+**Actors:** Patient
 
-**Scenario: **
+**Scenario:**
 
 1. User can visualize list of specialist doctors from different hospitals along with their ratings and reviews. 
 2. User can visit to the doctor’s profile to see doctor’s specialization, doctor’s availability and timing, doctor’s chamber location, visiting charge.
@@ -137,8 +138,7 @@ Unsuccessful:
 2. If technical issue then showing ‘Stay in same page’.
 3. If patient's session expires during submission, ‘Prompt to login again’. 
 
-
-              Exception: Stay in same page if possible
+Exception: Stay in same page if possible
 
 
 ### Title: Online Report 
@@ -158,7 +158,7 @@ Unsuccessful:
 2. No Database Connection.
 3. prompt to login again.  
 
-**Precondition: **
+**Precondition:**
 
 1. Patient and doctor must be registered and have an account in the system.
 2. Patient must have medical condition.
@@ -171,8 +171,7 @@ Unsuccessful:
 2. If technical issue then showing ‘Stay in same page’.
 3. If patient's session expires during submission, ‘Prompt to login again’.
 
- 
-              Exception: Stay in same page if possible.
+Exception: Stay in same page if possible.
 
 
 
