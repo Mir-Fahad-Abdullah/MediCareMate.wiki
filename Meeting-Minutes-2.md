@@ -24,6 +24,6 @@ End Time: 12.45 am
 |      Extended use case for Ongoing Serial, Investigation List    |         ON            | 22/04/2024   |
 |   Class Diagram for Patient Ongoing Serial, Investigation List  | ON  |   22/04/2024   |
 |   Use case diagram for Pay Online, Doctors list   |         SS          | 22/04/2024  |
-|      Extended use case for Patient Profile, Doctors list   |        SS           | 22/04/2024   |
-|   Class Diagram for Patient Profile, Give Review | SS   |   22/04/2024   |
+|      Extended use case for Pay Online, Doctors list  |        SS           | 22/04/2024   |
+|   Class Diagram for Pay Online, Doctors list | SS   |   22/04/2024   |
 
