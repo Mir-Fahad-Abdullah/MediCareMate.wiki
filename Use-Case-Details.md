@@ -250,3 +250,62 @@ Unsuccessful:
 **Exception:** Stay on the same page if possible
 
 
+### Title: Online Payment
+
+**Actors:** 
+
+1. Patient
+2. Admin
+
+**Scenario:** 
+
+1. A patient can make online payment to book appointment and medical tests by using bKash or credit card.
+2. The system securely processes the payment using integrated payment gateways or third party payment processors.
+3. Upon successful payment processing, the system confirms the transaction and provides a payment receipt to the patient.
+4. The admin receives the notification of successful payment.
+
+**Precondition:**
+
+1. The patient must be registered and logged into the “MediCareMate” Website.
+2. The patient using phone number or credit card number must be valid to make payment.
+3. The patient must put valid amount to make payment.
+4. The admin must have access to the system administration panel.
+
+ 
+**Post-condition:**
+
+1. Successful: The patient receives confirmation of the successful payment along with a payment receipt.
+2. Unsuccessful: The user might have entered wrong or invalid phone number or credit number. The system displays an error message indicating the reason for payment failure.
+
+**Exception:** Remain on the same page, allowing the user to try again.
+
+### Title: Review
+
+**Actors:**
+
+1. Patient
+2. Administrator(admin)
+
+**Scenario:**
+
+1. The user select the option to submit a review and provide their feedback which may include ratings and comment.
+2. The Admin accesses the review management dashboard to review the submitted feedback.
+3. The admin evaluates the content of the review for relevance, appropriateness and compliance with guidelines.
+
+**Precondition:**
+
+1. The patient must be registered and logged into the “MediCareMate” Website.
+2. The patient must be received services from “MediCareMate” website.
+3. The admin must have access to the system administration panel.
+
+**Post-condition:**
+
+1. If successful: The approved reviews are visible to other users, providing insights into the quality of the services. 
+2. If unsuccessful: The user id must be invalid or database server error. The system displays an error message indicating the reason for the failure.
+
+**Exception:** Remain on the same page, allowing the user to try again.
+
+
+
+
+
