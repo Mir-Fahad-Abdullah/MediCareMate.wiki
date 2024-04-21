@@ -173,6 +173,80 @@ Unsuccessful:
 
 Exception: Stay in same page if possible.
 
+### Title:  Investigation List and Booking
 
+**Actor:** Patient, Admin
+
+**Scenario:**
+
+1. Patient logs into the system.
+2. Choose Hospital
+3. Patient can see the price list of various hospital
+4. Choose date and time 
+5. Confirm Booking
+6. Get Serial
+7. Sent confirmation notification
+
+
+**Exception:**
+
+1. Required page not found
+2. Price list does not show
+3. No Database found.
+4. prompt to login again. 
+
+**Precondition:**
+
+1. Patients must be registered and have an account in the 
+system.
+2. Patients must be logged in to access the booking feature.
+3. The hospital must have all the investigations/tests
+available.
+4. Admin must show the price rate of all the 
+investigation/test.
+
+**Post-condition:**
+
+Successful: Patient successfully see and book for desire tests to the system.
+
+Unsuccessful: 
+1. If there is a technical issue, then show ‘Stay on the same page’.
+2. If patient's session expires during submission, ‘Prompt to login again’. 
+
+**Exception:** Stay on the same page if possible.
+
+
+### Title:  Ongoing Serial
+
+**Actor:** Patient & Doctor
+
+**Scenario:**
+
+1. Patients can see the current serial number.
+2. Patients can see how many serials are left.
+3. Doctors can have a next serial by pressing next.
+
+**Exception:**
+
+1. Required page not found
+2. Serial not updated.
+3. Cannot have next serial.
+
+**Precondition:**
+
+1. Patients and doctors must be registered and have an 
+account in the system.
+2. Patients must have a serial number.
+
+**Post-condition:**
+Successful: Doctor successfully get the next patient
+
+Unsuccessful: 
+
+1. If patients are not available, then the next serial will get the position.
+2. If there is a technical issue, then show ‘Stay in the same page’.
+3. If patient's session expires during submission, ‘Prompt to login again’. 
+
+**Exception:** Stay on the same page if possible
 
 
