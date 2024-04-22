@@ -1,4 +1,4 @@
-# Coding Standards: (JavaScript)
+# Coding Standards: (Node.js)
 
 ## Variable Name:
 * Should use descriptive and meaningful names for variables. 
