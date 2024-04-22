@@ -1,5 +1,6 @@
 
-[SRS-Software.Requirement.Specification.for.MediCareMate.pdf](https://github.com/Mir-Fahad-Abdullah/MediCareMate/files/15065230/SRS-Software.Requirement.Specification.for.MediCareMate.pdf)
+[SRS-Software.Requirement.Specification.for.MediCareMate.pdf](https://github.com/Mir-Fahad-Abdullah/MediCareMate/files/15066977/SRS-Software.Requirement.Specification.for.MediCareMate.pdf)
+
 
 
 
@@ -155,8 +156,8 @@ In our **"MediCareMate”** project, users need a simple way to book appointment
 Operating environment for the **"MediCareMate"** system is as listed below.
 
 * Operating system: Any kind of OS which supports browsing.
-* Database: Firebase.
-* Platform: HTML, CSS and JavaScript.
+* Database: MongoDB.
+* Platform: HTML, CSS and Node.js.
 
 
 ### 2.4  Constraints
