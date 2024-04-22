@@ -7,7 +7,7 @@ Start Time: 11.15 am
 End Time: 12.45 am
 
 # Desisions
-* JavaScript coding conventions will be used as Coding standard for the project.(sample format is uploaded GitHub Wiki)
+* Node.js coding conventions will be used as Coding standard for the project.(sample format is uploaded GitHub Wiki)
 * Documentation tool “JSDoc” is selected for the project.
 
 # Actions
