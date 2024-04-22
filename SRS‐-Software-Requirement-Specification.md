@@ -190,7 +190,7 @@ Operating environment for the **"MediCareMate"** system is as listed below.
 * Users can see the doctor’s details where the doctor got the MBBS degree, how many postgraduation degrees the doctor has, and what the doctor specializes in.
 * Users see the star mark as a review of the doctor and the most popular doctor at the top of the screen of their search specialization.
 
-2. As a user, I want to get an appointment with the doctors and get a serial for an investigation at the hospital.
+2. As a user, I want to get an appointment with the doctors and get a serial for an investigation at the hospital so that i can save my time.
 
 **Confirmation:**
 
@@ -209,7 +209,7 @@ Operating environment for the **"MediCareMate"** system is as listed below.
 
 **Doctor’s view:**
 
-As a doctor, I can see the patient’s details and previous reports and comments on the patient so that I can give a better treatment to the patient.
+As a doctor, I want to see the patient’s details and previous reports and comments on the patient so that I can give a better treatment to the patient.
 
 **Confirmation:**
 
@@ -219,7 +219,7 @@ As a doctor, I can see the patient’s details and previous reports and comments
 
 **Admin view:**
 
-As an admin, I can add doctors list as well as hospital list and control the schedule so that everyone can use this easily.
+As an admin, I want add doctors list as well as hospital list and control the schedule so that everyone can use this easily.
 
 **Confirmation:**
 
@@ -230,7 +230,7 @@ As an admin, I can add doctors list as well as hospital list and control the sch
 
 **Guest User View:**
 
-As a guest, I can just see the doctor’s profiles and investigation list with price rates.
+As a guest, I just want to see the doctor’s profiles and investigation list with price rates so that i can know about the site.
 
 ### 3.2	Non Functional Requirements
 
