@@ -1,5 +1,5 @@
 
-[SRS-Software Requirement Specification for MediCareMate.pdf](https://github.com/Mir-Fahad-Abdullah/MediCareMate/files/14901678/SRS-Software.Requirement.Specification.for.MediCareMate.pdf)
+[SRS-Software.Requirement.Specification.for.MediCareMate.pdf](https://github.com/Mir-Fahad-Abdullah/MediCareMate/files/15065230/SRS-Software.Requirement.Specification.for.MediCareMate.pdf)
 
 
 
@@ -155,8 +155,8 @@ In our **"MediCareMate”** project, users need a simple way to book appointment
 Operating environment for the **"MediCareMate"** system is as listed below.
 
 * Operating system: Any kind of OS which supports browsing.
-* Database: SQLite.
-* Platform: Python, Django, JavaScript.
+* Database: Firebase.
+* Platform: HTML, CSS and JavaScript.
 
 
 ### 2.4  Constraints
@@ -182,13 +182,17 @@ Operating environment for the **"MediCareMate"** system is as listed below.
 **User view:**
 
 1. As a user, I want to see the doctor’s review and the doctor’s details so that I can get the best doctor according to patient demand.
+
 **Confirmation:**
+
 * Users have two options to share their experience and read others’ experience.
 * Users can see the doctor’s details where the doctor got the MBBS degree, how many postgraduation degrees the doctor has, and what the doctor specializes in.
 * Users see the star mark as a review of the doctor and the most popular doctor at the top of the screen of their search specialization.
 
 2. As a user, I want to get an appointment with the doctors and get a serial for an investigation at the hospital.
+
 **Confirmation:**
+
 * Users must send requests to get appointments with only one name for that doctor and get a serial number.
 * Users can see the ongoing serial number and see the doctor’s arrival time and exit time.
 * Users can see the investigation prices of hospitals and get an appointment for investigation.
@@ -196,11 +200,14 @@ Operating environment for the **"MediCareMate"** system is as listed below.
 * Users can pay on online method.
 
 3. As a user, I want to cancel my previous appointment if needed so that others can get that serial.
+
 **confirmation:**
+
 * Users also can apply for the next appointment at any time.
 * The user can log out and clear his all history.
 
 **Doctor’s view:**
+
 As a doctor, I can see the patient’s details and previous reports and comments on the patient so that I can give a better treatment to the patient.
 
 **Confirmation:**
@@ -210,7 +217,9 @@ As a doctor, I can see the patient’s details and previous reports and comments
 * The doctor set their profiles.
 
 **Admin view:**
+
 As an admin, I can add doctors list as well as hospital list and control the schedule so that everyone can use this easily.
+
 **Confirmation:**
 
 * Admin set the arrival and exit time of a doctor.
@@ -219,6 +228,7 @@ As an admin, I can add doctors list as well as hospital list and control the sch
 * Admin can view the doctor and patient profiles.
 
 **Guest User View:**
+
 As a guest, I can just see the doctor’s profiles and investigation list with price rates.
 
 ### 3.2	Non Functional Requirements
