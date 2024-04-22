@@ -9,8 +9,8 @@
  **End Time:** 11.30 pm
 
 # Decisions
-* Javascript is selected for the project.
-* Django is selected as a FrameWork.
+* HTML & CSS is selected for the project.
+* Nodejs is selected as a FrameWork.
 
 
 
