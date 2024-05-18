@@ -5,6 +5,7 @@
 
 1. Patient
 2. Doctor
+3. Administrator (Admin)
 
 **Scenario:**
 
