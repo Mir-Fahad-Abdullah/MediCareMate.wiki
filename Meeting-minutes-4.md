@@ -1,4 +1,4 @@
-**Date/Location:** 20 May 2024 / Google Meet
+**Date/Location:** 19 May 2024 / Google Meet
 
 **Attendance:** Othi Sultana Neha (ON), Farjana Akter (FA), Shirat Jamin Shefa (SS), Mir Fahad Abdullah (MF)
 
@@ -9,14 +9,14 @@
 # Decisions
 
 * We have divided our next task to each individuals.
-* Each member have to works on the connection between database(MongoDB) & backend.
+* After completed the backend coding, we will start documentation and unit testing.
 
 
 # Actions
 
 * Completely done our frontend work by HTML & CSS.
 * We have to learn the instruction of GitHub.
-* Done our connection between database(MongoDB) and  backend.
+* Done our connection between database.
 
 
 |                 Actions                                  | Allocated Team Member(s) | Deadline  |
