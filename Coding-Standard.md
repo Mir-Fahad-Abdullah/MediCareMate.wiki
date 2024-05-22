@@ -18,13 +18,13 @@ For Boolean type variables, start with "is/has/have". (if it’s not necessary t
 doctorAvailable = True
 
 ## Constants Name:
-Constants should be all upper case, with underscores separating words.
+Constants should be all in the Camel Casing convention.
 
 **Example:**
 
-MAX_APPOINTMENTS_PER_DAY 
+maxAppointmentPerDay 
 
-VISITING_CHARGES
+visitingCharges 
 
 ## Method Name:
 Method name should use lower Camel Case.
