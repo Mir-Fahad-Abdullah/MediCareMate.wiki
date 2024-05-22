@@ -1,4 +1,4 @@
-**Date/Location:** 16-May-2024/ Google Meet
+**Date/Location:** 15-May-2024/ Google Meet
 
 **Attendees:** Othi Sultana Neha (ON), Farjana Akter (FA), Shirat Jamin Shefa (SS), Mir Fahad Abdullah (MF)
 
