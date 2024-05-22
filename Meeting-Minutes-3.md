@@ -18,7 +18,7 @@
 
 |                 Action                         | Allocated Team Member(s)| Deadline |
 |:----------------------------------------------:|:-----------------------:|:-------:|
-|  URL for Account Creation, Payment, Review     |SS                       | 19/5/24|
-| URL for Investigation list & Ongoing Serial    | ON                      | 19/5/24|
-| URL for Appointment booking & Online report    | FA                      | 19/5/24|
-| URL for Log in,Dashboard,Patient profile,Doctor list    | MF                     | 19/5/24|
+|  URL for Account Creation, Payment, Review     |SS                       | 18/5/24|
+| URL for Investigation list & Ongoing Serial    | ON                      | 18/5/24|
+| URL for Appointment booking & Online report    | FA                      | 18/5/24|
+| URL for Log in,Dashboard,Patient profile,Doctor list    | MF                     | 18/5/24|
